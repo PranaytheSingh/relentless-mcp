@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "relentless": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/TO/relentless-cms-ts/packages/relentless-mcp/build/index.js"
+      ],
+      "env": {
+        "RELENTLESS_API_KEY": "rts_your_api_key_here"
+      }
+    }
+  }
+}
