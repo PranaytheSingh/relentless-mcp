@@ -2,6 +2,10 @@
 
 Model Context Protocol (MCP) server for Relentless CMS. This enables AI assistants like Claude to read from and write to your Notion databases through the Relentless API with built-in validation and robustness features.
 
+<a href="https://glama.ai/mcp/servers/@PranaytheSingh/relentless-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@PranaytheSingh/relentless-mcp/badge" alt="Relentless Server MCP server" />
+</a>
+
 ## Features
 
 - 🤖 **AI-Powered Content Creation** - Let Claude write directly to your Notion databases
